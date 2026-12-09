@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Röleve — Bina rölevesi cebinizde</title>
+<meta name="description" content="Röleve: sahada ölçü, dengeleme, kat planı, kesit, görünüş, NetCAD uyumlu CAD, 360° sanal gezinti ve tespit raporu. Android uygulamasını indirin.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Röleve — Bina rölevesi cebinizde">
+<meta property="og:description" content="Ölçün, çizin, raporlayın. Sahadan ofise tek uygulama.">
+<meta property="og:image" content="https://terminacompany.github.io/roleve/img/og.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #000;
+    --panel: #0d0f14;
+    --line: #1d222c;
+    --text: #e9ecf2;
+    --muted: #9aa3b2;
+    --blue: #1f4fbf;
+    --blue-hi: #3b6fe6;
+    --green: #7cfc00;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  /* Üst çubuk */
+  header.bar {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(0,0,0,.82);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; letter-spacing: .3px; }
+  .brand img { width: 30px; height: 30px; }
+  nav a { text-decoration: none; color: var(--muted); margin-left: 22px; font-size: 15px; }
+  nav a:hover { color: var(--text); }
+  @media (max-width: 640px) { nav a:not(.cta) { display: none; } }
+
+  /* Giriş */
+  .hero { padding: 72px 0 56px; text-align: center; }
+  .hero img.logo {
+    width: min(320px, 70vw); height: auto;
+  }
+  .hero h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.2; margin: 28px 0 12px; letter-spacing: -.5px; }
+  .hero h1 em { font-style: normal; color: var(--green); }
+  .hero p.lead { color: var(--muted); font-size: 18px; max-width: 640px; margin: 0 auto 32px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 14px 26px; border-radius: 999px;
+    background: var(--blue); color: #fff; text-decoration: none; font-weight: 600; font-size: 17px;
+    border: 1px solid var(--blue-hi);
+    transition: background .15s, transform .15s;
+  }
+  .btn:hover { background: var(--blue-hi); transform: translateY(-1px); }
+  .btn svg { width: 20px; height: 20px; }
+  .btn.ghost { background: transparent; border-color: var(--line); color: var(--text); }
+  .btn.ghost:hover { border-color: var(--muted); background: transparent; }
+  .meta { margin-top: 14px; color: var(--muted); font-size: 14px; }
+  .meta b { color: var(--text); font-weight: 600; }
+
+  /* Bölümler */
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 28px; margin: 0 0 8px; letter-spacing: -.3px; }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px;
+  }
+  .card h3 { margin: 12px 0 6px; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .ico {
+    width: 40px; height: 40px; border-radius: 10px;
+    display: grid; place-items: center;
+    background: rgba(31,79,191,.18); color: var(--blue-hi);
+  }
+  .ico svg { width: 22px; height: 22px; }
+
+  /* Kurulum adımları */
+  ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; display: grid; gap: 12px; }
+  ol.steps li {
+    counter-increment: s; position: relative;
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px 18px 18px 64px;
+  }
+  ol.steps li::before {
+    content: counter(s); position: absolute; left: 18px; top: 16px;
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--green); color: #000; font-weight: 700;
+    display: grid; place-items: center;
+  }
+  ol.steps b { display: block; margin-bottom: 2px; }
+  ol.steps span { color: var(--muted); font-size: 15px; }
+  .note { margin-top: 18px; color: var(--muted); font-size: 14px; }
+
+  /* Sürüm notları */
+  .release { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .release h3 { margin: 0 0 4px; }
+  .release .date { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
+  .release ul { margin: 0; padding-left: 20px; color: var(--muted); }
+  .release li { margin: 6px 0; }
+  .release li b { color: var(--text); font-weight: 600; }
+
+  footer { border-top: 1px solid var(--line); padding: 32px 0 48px; color: var(--muted); font-size: 14px; text-align: center; }
+  footer .made b { color: var(--green); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="img/gear.png" alt="">Röleve</a>
+    <nav>
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#kurulum">Kurulum</a>
+      <a href="#surum">Sürüm notları</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <img class="logo" src="img/logo.webp" alt="Röleve Project logosu" width="320" height="320">
+    <h1>Bina rölevesi <em>cebinizde.</em></h1>
+    <p class="lead">Sahada ölçün; plan, kesit, görünüş ve 3B model kendiliğinden oluşsun. NetCAD'e hazır DXF, antetli PDF pafta, tespit raporu ve 360° sanal gezinti tek uygulamada.</p>
+    <a class="btn" id="download" href="https://github.com/terminacompany/roleve/releases/latest/download/Roleve.apk">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+      Android için indir
+    </a>
+    <div class="meta">Sürüm <b id="version">17.0.0.22</b> · Android 7.0 ve üstü</div>
+  </div>
+
+  <section id="ozellikler">
+    <div class="wrap">
+      <h2>Neler yapar?</h2>
+      <p class="sub">Röleve, mevcut bina rölevesini kâğıt krokiden kurtarmak için mühendisler tarafından tasarlandı.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 17 3l4 4L7 21H3z"/><path d="m14 6 4 4"/><path d="m9 11 2 2"/><path d="m11 9 2 2"/></svg></div>
+          <h3>Ölçü ve dengeleme</h3>
+          <p>Krokiyi parmağınızla çizin, duvar ve köşegen ölçülerini girin. Fazla ölçüler en küçük kareler yöntemiyle dengelenir; hatalı okuma hemen işaretlenir.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M3 12h9v9"/><path d="M12 3v5"/></svg></div>
+          <h3>Plan, kesit, görünüş, 3B</h3>
+          <p>Mahaller ortak duvarlarla bağlanır; kat planı, kesit, dört cephe görünüşü ve 3B model ölçülerden kendiliğinden üretilir.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></div>
+          <h3>NetCAD alışkanlığıyla CAD</h3>
+          <p>Komut satırında Y,X / @dY,dX / @uzaklık&lt;açı girişi, grad ve semt açısı, ötele, buda, uzat, kavis. Koordinat listesi ve Helmert ile yerel sisteme oturtma.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></div>
+          <h3>360° sanal gezinti</h3>
+          <p>Nişangâhı ekrandaki toplara kilitleyerek çekin, oda gözünüzün önünde oluşsun. Gezintide oda geometrisi içinde gerçekten yürüyün; panoramada mesafe ve yükseklik ölçün.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg></div>
+          <h3>Tespit ve fotoğraf</h3>
+          <p>Çatlak, nem, hasar tespitlerini plandaki yerine bağlayın; fotoğrafları işaretleyin. Numaralı fotoğraf föyü ve tespit raporu tek dokunuşla hazır.</p>
+        </div>
+        <div class="card">
+          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 15h6"/></svg></div>
+          <h3>Firmanıza özel çıktılar</h3>
+          <p>DXF (Türkçe, AIA ya da kendi katman şablonunuz), firma logolu antetli PDF pafta, alan tablosu (Excel), tek dosya HTML gezinti ve proje yedeği.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kurulum">
+    <div class="wrap">
+      <h2>Kurulum</h2>
+      <p class="sub">Uygulama şimdilik doğrudan indirilerek kurulur.</p>
+      <ol class="steps">
+        <li><b>APK'yı indirin</b><span>Telefonunuzdan yukarıdaki "Android için indir" düğmesine dokunun.</span></li>
+        <li><b>Kuruluma izin verin</b><span>İndirilen dosyayı açın. Android "bilinmeyen uygulamalar" uyarısı verirse tarayıcınıza bir kerelik kurulum izni verin.</span></li>
+        <li><b>Kurun ve açın</b><span>"Yükle"ye dokunun. Yeni sürüm çıktığında uygulama sizi kendisi haberdar eder.</span></li>
+      </ol>
+      <p class="note">Önceki bir sürüm yüklüyse yenisini üstüne kurmanız yeterli; projeleriniz silinmez. Verileriniz yalnız telefonunuzda tutulur.</p>
+      <p style="margin-top:28px"><a class="btn ghost" href="https://github.com/terminacompany/roleve/releases">Tüm sürümler</a></p>
+    </div>
+  </section>
+
+  <section id="surum">
+    <div class="wrap">
+      <h2>Son sürümde neler var?</h2>
+      <p class="sub">Sürüm kimliği BÜYÜK.KÜÇÜK.DÜZELTME.DOSYA biçimindedir; son sayı o sürümde değişen dosya sayısıdır.</p>
+      <div class="release">
+        <h3>17.0.0.22 — 360° Motoru v2</h3>
+        <div class="date">Aralık 2026</div>
+        <ul>
+          <li><b>Hedefe kilitlenerek çekim:</b> çevrede beliren toplara nişangâhla kilitlenin, halka dolunca fotoğraf kendiliğinden çekilir.</li>
+          <li><b>Canlı küre önizleme:</b> çekilen her kare ekranda yerine yapışır, boşluk kalan yer hemen görülür.</li>
+          <li><b>Yüksek kalite:</b> 44 kare ve 6144 piksel panorama; daha net ve daha gerçekçi.</li>
+          <li><b>Gerçek yürüyüş:</b> gezintide noktalar arasında oda geometrisi içinde ilerlersiniz; yere dokunarak da yürüyebilirsiniz.</li>
+          <li><b>Firma profili:</b> logo ve bilgileriniz paftaların antetine basılır; DXF katman şablonu seçilebilir.</li>
+          <li><b>Hata günlüğü:</b> sorun yaşarsanız Ayarlar'dan paylaşabilirsiniz.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="made">Made by <b>Terminac Company</b></div>
+    <div>© 2026 Röleve Project</div>
+  </div>
+</footer>
+
+<script>
+  // Sürüm bilgisi latest.json'dan (uygulamanın güncelleme denetimiyle aynı dosya).
+  fetch('latest.json', { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : null)
+    .then(j => {
+      if (!j) return;
+      if (j.version) document.getElementById('version').textContent = j.version;
+      if (j.apkUrl) document.getElementById('download').href = j.apkUrl;
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>
