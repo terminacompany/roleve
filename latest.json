@@ -1,7 +1,7 @@
 {
-  "version": "18.0.3.6",
-  "build": 180003,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v18.0.3.6/Roleve.apk",
-  "notes": "E-posta bağlantısıyla doğrulama desteği.",
+  "version": "19.0.0.46",
+  "build": 190000,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v19.0.0.46/Roleve.apk",
+  "notes": "Hesap Motoru: metraj (Excel/JSON), tolerans kontrolleri, eğik ölçü, parametrik güncelleme, ham + dengelenmiş model çıktısı.",
   "minBuild": 0
 }
