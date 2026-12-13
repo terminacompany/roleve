@@ -1,7 +1,7 @@
 {
-  "version": "19.0.0.46",
-  "build": 190000,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v19.0.0.46/Roleve.apk",
-  "notes": "Hesap Motoru: metraj (Excel/JSON), tolerans kontrolleri, eğik ölçü, parametrik güncelleme, ham + dengelenmiş model çıktısı.",
+  "version": "19.0.1.9",
+  "build": 190001,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v19.0.1.9/Roleve.apk",
+  "notes": "Giriş düzeltmeleri: anında kayıt, şifre sıfırlama bağlantısı uygulamayı açar.",
   "minBuild": 0
 }
