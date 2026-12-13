@@ -1,7 +1,7 @@
 {
-  "version": "19.0.1.9",
-  "build": 190001,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v19.0.1.9/Roleve.apk",
-  "notes": "Giriş düzeltmeleri: anında kayıt, şifre sıfırlama bağlantısı uygulamayı açar.",
+  "version": "19.0.2.10",
+  "build": 190002,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v19.0.2.10/Roleve.apk",
+  "notes": "Kodlu e-posta: onay ve şifre sıfırlamada 6 haneli kod.",
   "minBuild": 0
 }
