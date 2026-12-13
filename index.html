@@ -133,6 +133,7 @@
 </header>
 
 <main>
+  <div id="auth-banner" hidden style="max-width:720px;margin:24px auto 0;padding:18px 22px;border-radius:14px;font-size:17px;line-height:1.5"></div>
   <div class="hero wrap">
     <img class="logo" src="img/logo.webp" alt="Röleve Project logosu" width="320" height="320">
     <h1>Bina rölevesi <em>cebinizde.</em></h1>
@@ -141,7 +142,7 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
       Android için indir
     </a>
-    <div class="meta">Sürüm <b id="version">18.0.2.7</b> · Android 7.0 ve üstü</div>
+    <div class="meta">Sürüm <b id="version">18.0.3.6</b> · Android 7.0 ve üstü</div>
   </div>
 
   <section id="ozellikler">
@@ -202,6 +203,13 @@
       <h2>Son sürümde neler var?</h2>
       <p class="sub">Sürüm kimliği BÜYÜK.KÜÇÜK.DÜZELTME.DOSYA biçimindedir; son sayı o sürümde değişen dosya sayısıdır.</p>
       <div class="release">
+        <h3>18.0.3.6 — E-posta bağlantısıyla doğrulama</h3>
+        <div class="date">Aralık 2026</div>
+        <ul>
+          <li><b>Doğrulama:</b> e-postadaki bağlantıya tıklayıp uygulamada "Bağlantıyla doğruladım, giriş yap" ile devam edebilirsiniz.</li>
+        </ul>
+      </div>
+      <div class="release">
         <h3>18.0.2.7 — Kayıt düzeltmeleri</h3>
         <div class="date">Aralık 2026</div>
         <ul>
@@ -259,6 +267,20 @@
       if (j.apkUrl) document.getElementById('download').href = j.apkUrl;
     })
     .catch(() => {});
+
+  // E-postadaki doğrulama bağlantısı buraya döner (Supabase Site URL).
+  (function () {
+    const q = new URLSearchParams(location.search + '&' + location.hash.replace(/^#/, ''));
+    const b = document.getElementById('auth-banner');
+    if (q.get('error') || q.get('error_code')) {
+      b.textContent = 'Bu bağlantının süresi dolmuş ya da daha önce kullanılmış. E-postanız zaten doğrulandıysa Röleve uygulamasından giriş yapabilirsiniz; değilse uygulamadan yeni kod isteyin.';
+      b.style.background = '#3a1d1d'; b.hidden = false;
+    } else if (q.get('code') || q.get('access_token') || q.get('type') === 'signup') {
+      b.textContent = '✓ E-postanız doğrulandı. Röleve uygulamasına dönüp e-posta ve şifrenizle giriş yapın.';
+      b.style.background = '#1d3a24'; b.hidden = false;
+    }
+    if (!b.hidden) { history.replaceState(null, '', location.pathname); b.scrollIntoView(); }
+  })();
 </script>
 </body>
 </html>

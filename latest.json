@@ -1,7 +1,7 @@
 {
-  "version": "18.0.2.7",
-  "build": 180002,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v18.0.2.7/Roleve.apk",
-  "notes": "Kayıt düzeltmeleri: gereksiz kod e-postası gönderilmez, bekleme süreleri açıkça yazılır.",
+  "version": "18.0.3.6",
+  "build": 180003,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v18.0.3.6/Roleve.apk",
+  "notes": "E-posta bağlantısıyla doğrulama desteği.",
   "minBuild": 0
 }
