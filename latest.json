@@ -1,7 +1,7 @@
 {
-  "version": "18.0.0.22",
-  "build": 180000,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v18.0.0.22/Roleve.apk",
-  "notes": "Hesapla giriş: e-posta ve şifre, e-posta kodu ile kayıt ve şifre sıfırlama; ilk girişten sonra internetsiz kullanım.",
+  "version": "18.0.1.7",
+  "build": 180001,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v18.0.1.7/Roleve.apk",
+  "notes": "Giriş düzeltmeleri: Google/Microsoft için açıklama, sunucu hatalarında gerçek neden.",
   "minBuild": 0
 }
