@@ -1,7 +1,7 @@
 {
-  "version": "17.0.0.22",
-  "build": 170000,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v17.0.0.22/Roleve.apk",
-  "notes": "360° Motoru v2: hedefe kilitlenerek çekim, canlı küre önizleme, yüksek kalite (44 kare, 6144 px), oda geometrisinde yürüyüş.",
+  "version": "18.0.0.22",
+  "build": 180000,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v18.0.0.22/Roleve.apk",
+  "notes": "Hesapla giriş: e-posta ve şifre, e-posta kodu ile kayıt ve şifre sıfırlama; ilk girişten sonra internetsiz kullanım.",
   "minBuild": 0
 }
