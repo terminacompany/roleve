@@ -1,7 +1,7 @@
 {
-  "version": "18.0.1.7",
-  "build": 180001,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v18.0.1.7/Roleve.apk",
-  "notes": "Giriş düzeltmeleri: Google/Microsoft için açıklama, sunucu hatalarında gerçek neden.",
+  "version": "18.0.2.7",
+  "build": 180002,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v18.0.2.7/Roleve.apk",
+  "notes": "Kayıt düzeltmeleri: gereksiz kod e-postası gönderilmez, bekleme süreleri açıkça yazılır.",
   "minBuild": 0
 }
