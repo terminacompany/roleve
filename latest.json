@@ -1,7 +1,7 @@
 {
-  "version": "20.1.0.13",
-  "build": 200100,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.1.0.13/Roleve.apk",
-  "notes": "Hesap silme talebi ve hata günlüğü artık e-postayla gönderiliyor; gizlilik metni güncellendi.",
+  "version": "20.1.1.8",
+  "build": 200101,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.1.1.8/Roleve.apk",
+  "notes": "360° çekim kolaylaştı: artı hedefler titremiyor, kilitlenme kolay, kare kaçtı tekrarı bitti.",
   "minBuild": 0
 }
