@@ -1,7 +1,7 @@
 {
-  "version": "20.0.0.82",
-  "build": 200000,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.0.0.82/Roleve.apk",
-  "notes": "Büyük güncelleme: yedekler ve kalıcı geri al, çekim merkezi ve obje çekimi, plan işaretleme ve katmanlar, 3B görüntüleyici, yeni çıktı biçimleri (web 3B, GLB, USDZ, LAS, SVG…), hesap silme ve KVKK.",
+  "version": "20.1.0.13",
+  "build": 200100,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.1.0.13/Roleve.apk",
+  "notes": "Hesap silme talebi ve hata günlüğü artık e-postayla gönderiliyor; gizlilik metni güncellendi.",
   "minBuild": 0
 }
