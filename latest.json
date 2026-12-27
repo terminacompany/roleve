@@ -1,7 +1,7 @@
 {
-  "version": "19.1.0.31",
-  "build": 190100,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v19.1.0.31/Roleve.apk",
-  "notes": "Saha testi düzeltmeleri: kamera sırasında kapanınca fotoğraf kurtarma, yatay ekran, kroki ve görünüş düzeltmeleri.",
+  "version": "20.0.0.82",
+  "build": 200000,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.0.0.82/Roleve.apk",
+  "notes": "Büyük güncelleme: yedekler ve kalıcı geri al, çekim merkezi ve obje çekimi, plan işaretleme ve katmanlar, 3B görüntüleyici, yeni çıktı biçimleri (web 3B, GLB, USDZ, LAS, SVG…), hesap silme ve KVKK.",
   "minBuild": 0
 }
