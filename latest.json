@@ -1,7 +1,7 @@
 {
-  "version": "20.2.0.24",
-  "build": 200200,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.2.0.24/Roleve.apk",
-  "notes": "Yeni 360° ekranı; yarım kalan çekime devam ve açılışta kurtarma; ARCore kaldırıldı.",
+  "version": "20.3.0.22",
+  "build": 200300,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.3.0.22/Roleve.apk",
+  "notes": "Nişan almadan 360° çekim; ölçü raporu; birim/virgül, köşegen ve poligon kapanma kontrolleri.",
   "minBuild": 0
 }
