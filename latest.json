@@ -1,7 +1,7 @@
 {
-  "version": "20.1.1.8",
-  "build": 200101,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.1.1.8/Roleve.apk",
-  "notes": "360° çekim kolaylaştı: artı hedefler titremiyor, kilitlenme kolay, kare kaçtı tekrarı bitti.",
+  "version": "20.2.0.24",
+  "build": 200200,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.2.0.24/Roleve.apk",
+  "notes": "Yeni 360° ekranı; yarım kalan çekime devam ve açılışta kurtarma; ARCore kaldırıldı.",
   "minBuild": 0
 }
