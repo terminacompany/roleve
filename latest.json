@@ -1,7 +1,7 @@
 {
-  "version": "20.5.0.54",
-  "build": 200500,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.5.0.54/Roleve.apk",
-  "notes": "Açık/koyu tema, aranabilir proje listesi (durum, sıralama), kısa tanıtım, krokide hiza yakalaması.",
+  "version": "20.6.0.74",
+  "build": 200600,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.6.0.74/LazerProjects.apk",
+  "notes": "Yeni ad: Lazer Projects (B1LEN Systems). Tek dokunuşla teslim paketi (PDF, DXF, Excel, fotoğraflar), Excel metraj, NetCAD uyumlu DXF katman adları.",
   "minBuild": 0
 }

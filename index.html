@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Röleve — Bina rölevesi cebinizde</title>
-<meta name="description" content="Röleve: sahada ölçü, dengeleme, kat planı, kesit, görünüş, NetCAD uyumlu CAD, 360° sanal gezinti ve tespit raporu. Android uygulamasını indirin.">
+<title>Lazer Projects — Bina rölevesi cebinizde</title>
+<meta name="description" content="Lazer Projects: sahada ölçü, dengeleme, kat planı, kesit, görünüş, NetCAD uyumlu CAD, 360° sanal gezinti ve tespit raporu. Android uygulamasını indirin.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="Röleve — Bina rölevesi cebinizde">
+<meta property="og:title" content="Lazer Projects — Bina rölevesi cebinizde">
 <meta property="og:description" content="Ölçün, çizin, raporlayın. Sahadan ofise tek uygulama.">
 <meta property="og:image" content="https://terminacompany.github.io/roleve/img/og.jpg">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -123,7 +123,7 @@
 
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="#"><img src="img/gear.png" alt="">Röleve</a>
+    <a class="brand" href="#"><img src="img/icon.png" alt="">Lazer Projects</a>
     <nav>
       <a href="#ozellikler">Özellikler</a>
       <a href="#kurulum">Kurulum</a>
@@ -135,20 +135,20 @@
 <main>
   <div id="auth-banner" hidden style="max-width:720px;margin:24px auto 0;padding:18px 22px;border-radius:14px;font-size:17px;line-height:1.5"></div>
   <div class="hero wrap">
-    <img class="logo" src="img/logo.webp" alt="Röleve Project logosu" width="320" height="320">
+    <img class="logo" src="img/lazer_logo.png" alt="Lazer Projects logosu" width="320">
     <h1>Bina rölevesi <em>cebinizde.</em></h1>
     <p class="lead">Sahada ölçün; plan, kesit, görünüş ve 3B model kendiliğinden oluşsun. NetCAD'e hazır DXF, antetli PDF pafta, tespit raporu ve 360° sanal gezinti tek uygulamada.</p>
-    <a class="btn" id="download" href="https://github.com/terminacompany/roleve/releases/latest/download/Roleve.apk">
+    <a class="btn" id="download" href="https://github.com/terminacompany/roleve/releases/latest/download/LazerProjects.apk">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
       Android için indir
     </a>
-    <div class="meta">Sürüm <b id="version">20.5.0.54</b> · Android 7.0 ve üstü</div>
+    <div class="meta">Sürüm <b id="version">20.6.0.74</b> · Android 7.0 ve üstü</div>
   </div>
 
   <section id="ozellikler">
     <div class="wrap">
       <h2>Neler yapar?</h2>
-      <p class="sub">Röleve, mevcut bina rölevesini kâğıt krokiden kurtarmak için mühendisler tarafından tasarlandı.</p>
+      <p class="sub">Lazer Projects, mevcut bina rölevesini kâğıt krokiden kurtarmak için mühendisler tarafından tasarlandı.</p>
       <div class="grid">
         <div class="card">
           <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 17 3l4 4L7 21H3z"/><path d="m14 6 4 4"/><path d="m9 11 2 2"/><path d="m11 9 2 2"/></svg></div>
@@ -202,6 +202,16 @@
     <div class="wrap">
       <h2>Son sürümde neler var?</h2>
       <p class="sub">Sürüm kimliği BÜYÜK.KÜÇÜK.DÜZELTME.DOSYA biçimindedir; son sayı o sürümde değişen dosya sayısıdır.</p>
+      <div class="release">
+        <h3>20.6.0.74 — Lazer Projects</h3>
+        <div class="date">Aralık 2026</div>
+        <ul>
+          <li><b>Yeni ad:</b> uygulama artık Lazer Projects, yapımcısı B1LEN Systems. Güncelleme eski sürümün üzerine kurulur; projeleriniz yerinde kalır.</li>
+          <li><b>Teslim paketi:</b> tek dokunuşla paftalar (PDF), CAD (DXF), Excel metraj, numaralı fotoğraflar, fotoğraf föyü, tespit raporu ve içindekiler listesi tek ZIP'te.</li>
+          <li><b>Excel metraj:</b> mahaller, katlar, kontroller, tespitler ve fotoğraf listesi ayrı sayfalarda; sayılar hesaplanabilir hücre.</li>
+          <li><b>NetCAD uyumu:</b> DXF katman adlarındaki Türkçe harfler ASCII'ye çevriliyor; yazılar Türkçe kalıyor.</li>
+        </ul>
+      </div>
       <div class="release">
         <h3>20.5.0.54 — Yeni görünüm: açık ve koyu tema</h3>
         <div class="date">Aralık 2026</div>
@@ -353,7 +363,7 @@
 <footer>
   <div class="wrap">
     <div class="made">Made by <b>Terminac Company</b></div>
-    <div>© 2026 Röleve Project</div>
+    <div>© 2026 Lazer Projects · <b>B1LEN Systems</b></div>
   </div>
 </footer>
 
@@ -373,10 +383,10 @@
     const q = new URLSearchParams(location.search + '&' + location.hash.replace(/^#/, ''));
     const b = document.getElementById('auth-banner');
     if (q.get('error') || q.get('error_code')) {
-      b.textContent = 'Bu bağlantının süresi dolmuş ya da daha önce kullanılmış. E-postanız zaten doğrulandıysa Röleve uygulamasından giriş yapabilirsiniz; değilse uygulamadan yeni kod isteyin.';
+      b.textContent = 'Bu bağlantının süresi dolmuş ya da daha önce kullanılmış. E-postanız zaten doğrulandıysa Lazer Projects uygulamasından giriş yapabilirsiniz; değilse uygulamadan yeni kod isteyin.';
       b.style.background = '#3a1d1d'; b.hidden = false;
     } else if (q.get('code') || q.get('access_token') || q.get('type') === 'signup') {
-      b.textContent = '✓ E-postanız doğrulandı. Röleve uygulamasına dönüp e-posta ve şifrenizle giriş yapın.';
+      b.textContent = '✓ E-postanız doğrulandı. Lazer Projects uygulamasına dönüp e-posta ve şifrenizle giriş yapın.';
       b.style.background = '#1d3a24'; b.hidden = false;
     }
     if (!b.hidden) { history.replaceState(null, '', location.pathname); b.scrollIntoView(); }
