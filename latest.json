@@ -1,7 +1,7 @@
 {
-  "version": "20.4.0.26",
-  "build": 200400,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.4.0.26/Roleve.apk",
-  "notes": "Fotoğraftan ölçü (A4 referansı, hata payıyla); sensör kalibrasyonu; doğruluk testi.",
+  "version": "20.5.0.54",
+  "build": 200500,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.5.0.54/Roleve.apk",
+  "notes": "Açık/koyu tema, aranabilir proje listesi (durum, sıralama), kısa tanıtım, krokide hiza yakalaması.",
   "minBuild": 0
 }
