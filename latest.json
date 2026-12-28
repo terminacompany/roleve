@@ -1,7 +1,7 @@
 {
-  "version": "20.3.0.22",
-  "build": 200300,
-  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.3.0.22/Roleve.apk",
-  "notes": "Nişan almadan 360° çekim; ölçü raporu; birim/virgül, köşegen ve poligon kapanma kontrolleri.",
+  "version": "20.4.0.26",
+  "build": 200400,
+  "apkUrl": "https://github.com/terminacompany/roleve/releases/download/v20.4.0.26/Roleve.apk",
+  "notes": "Fotoğraftan ölçü (A4 referansı, hata payıyla); sensör kalibrasyonu; doğruluk testi.",
   "minBuild": 0
 }
